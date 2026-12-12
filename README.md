@@ -1,2 +1,2 @@
 # Student-Management-System
-Python-based Student Management System with student records and marks calculation.
+A Python-based Student Management System to add, view, search, update, and delete student records with marks calculation and percentage management.
